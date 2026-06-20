@@ -1,0 +1,8 @@
+{
+  "name": "PriCal",
+  "description": "PriCal is an elegant, comprehensive standard & scientific calculator supporting English and Bengali (বাংলা) formats, featuring translation, calculations history, and unit conversion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
